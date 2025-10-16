@@ -1,0 +1,27 @@
+@use "../variables" as v;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Work Sans", Arial, Helvetica, sans-serif;
+}
+
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  background-image: url('/background-pattern-desktop.svg');
+  background-color: var(--whiteish-purple);
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include v.breakpoint(medium) {
+    background-image: url('/background-pattern-mobile.svg');
+    padding-inline: 1.5rem;
+  }
+}

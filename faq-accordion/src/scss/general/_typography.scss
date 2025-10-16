@@ -1,0 +1,41 @@
+@use "../variables/" as v;
+
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--purple-dark);
+
+  @include v.breakpoint(medium) {
+    font-size: 2.125rem;
+  }
+}
+
+h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--purple-dark);
+
+  @include v.breakpoint(medium) {
+    font-size: 1rem;
+  }
+}
+
+p {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--purple-light);
+
+  @include v.breakpoint(medium) {
+    font-size: 0.875rem;
+  }
+}
+
+button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}

@@ -1,0 +1,10 @@
+$breakpoints-down: (
+  "small": 22.5em,
+  "medium": 40.625em,
+);
+
+@mixin breakpoint($size) {
+  @media (max-width: map-get($breakpoints-down, $size)) {
+    @content;
+  }
+}
